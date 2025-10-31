@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GitHub Explorer</title>
+    <link
+      href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./index.css" />
+  </head>
+  <body>
+    <div class="container">
+      <!-- Header -->
+      <header>
+        <div class="logo">
+          <i class="bx bxl-github"></i>
+          <h1>GitHub Explorer</h1>
+        </div>
+        <button class="theme-btn">
+          <i class="bx bx-moon"></i>
+        </button>
+      </header>
+
+      <!-- Search Section -->
+      <section class="search-section">
+        <div class="search-wrapper">
+          <div class="search-box">
+            <i class="bx bx-search search-icon"></i>
+            <input type="text" placeholder="Search for GitHub users..." />
+            <button class="search-btn">Search</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Profile Card -->
+      <section class="profile-section">
+        <div class="profile-card">
+          <div class="profile-content">
+            <div class="avatar-wrapper">
+              <img
+                src="https://avatars.githubusercontent.com/u/1?v=4"
+                alt="Avatar"
+                class="avatar"
+              />
+              <div class="avatar-badge">
+                <i class="bx bxs-check-circle"></i>
+              </div>
+            </div>
+
+            <div class="profile-info">
+              <div class="profile-header">
+                <h2 class="username">Sarah Anderson</h2>
+                <p class="bio">
+                  Full-stack Developer • Open Source Contributor • Building the
+                  future one commit at a time 🚀
+                </p>
+              </div>
+
+              <div class="profile-stats">
+                <div class="stat-item">
+                  <span class="stat-value">2.4K</span>
+                  <span class="stat-label">Followers</span>
+                </div>
+                <div class="stat-item">
+                  <span class="stat-value">186</span>
+                  <span class="stat-label">Following</span>
+                </div>
+                <div class="stat-item">
+                  <span class="stat-value">94</span>
+                  <span class="stat-label">Repositories</span>
+                </div>
+              </div>
+
+              <a href="#" class="profile-btn">
+                <i class="bx bxl-github"></i>
+                View GitHub Profile
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Repositories -->
+      <section class="repos-section">
+        <div class="section-header">
+          <h3 class="section-title">Popular Repositories</h3>
+          <a href="#" class="view-all">
+            View All
+            <i class="bx bx-right-arrow-alt"></i>
+          </a>
+        </div>
+
+        <div class="repo-grid">
+          <div class="repo-card">
+            <div class="repo-header">
+              <div class="repo-icon">
+                <i class="bx bx-folder"></i>
+              </div>
+              <h4 class="repo-name">react-dashboard</h4>
+            </div>
+            <p class="repo-description">
+              Modern admin dashboard built with React, TypeScript, and Tailwind
+              CSS featuring real-time analytics.
+            </p>
+            <div class="repo-meta">
+              <div class="meta-item">
+                <i class="bx bxs-star"></i>
+                <span>324</span>
+              </div>
+              <div class="meta-item">
+                <i class="bx bx-git-repo-forked"></i>
+                <span>58</span>
+              </div>
+              <div class="meta-item">
+                <i class="bx bx-time-five"></i>
+                <span>Updated 2d ago</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="repo-card">
+            <div class="repo-header">
+              <div class="repo-icon">
+                <i class="bx bx-code-alt"></i>
+              </div>
+              <h4 class="repo-name">api-gateway</h4>
+            </div>
+            <p class="repo-description">
+              High-performance API gateway with rate limiting, authentication,
+              and monitoring capabilities.
+            </p>
+            <div class="repo-meta">
+              <div class="meta-item">
+                <i class="bx bxs-star"></i>
+                <span>512</span>
+              </div>
+              <div class="meta-item">
+                <i class="bx bx-git-repo-forked"></i>
+                <span>89</span>
+              </div>
+              <div class="meta-item">
+                <i class="bx bx-time-five"></i>
+                <span>Updated 5d ago</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="repo-card">
+            <div class="repo-header">
+              <div class="repo-icon">
+                <i class="bx bx-palette"></i>
+              </div>
+              <h4 class="repo-name">design-system</h4>
+            </div>
+            <p class="repo-description">
+              Comprehensive design system with reusable components, tokens, and
+              documentation.
+            </p>
+            <div class="repo-meta">
+              <div class="meta-item">
+                <i class="bx bxs-star"></i>
+                <span>891</span>
+              </div>
+              <div class="meta-item">
+                <i class="bx bx-git-repo-forked"></i>
+                <span>142</span>
+              </div>
+              <div class="meta-item">
+                <i class="bx bx-time-five"></i>
+                <span>Updated 1w ago</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Recent Searches -->
+      <section class="history-section">
+        <h3 class="history-title">Recent Searches</h3>
+        <div class="history-tags">
+          <button class="history-tag">
+            <i class="bx bx-history"></i>
+            octocat
+          </button>
+          <button class="history-tag">
+            <i class="bx bx-history"></i>
+            torvalds
+          </button>
+          <button class="history-tag">
+            <i class="bx bx-history"></i>
+            gaearon
+          </button>
+          <button class="history-tag">
+            <i class="bx bx-history"></i>
+            addyosmani
+          </button>
+        </div>
+      </section>
+    </div>
+  </body>
+</html>
